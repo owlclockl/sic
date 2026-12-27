@@ -1,0 +1,4 @@
+.venv/
+ComfyUI/
+setup-report.txt
+comfyui-test.*.log
